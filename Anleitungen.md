@@ -1,5 +1,3 @@
-## Übersicht
-
 _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutzen, um..._
 
 **Behörden**
