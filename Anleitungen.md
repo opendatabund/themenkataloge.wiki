@@ -2,11 +2,11 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 
 **Behörden**
 * Ich möchte eine [neue Behörde hinzufügen](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#neue-beh%C3%B6rde-hinzuf%C3%BCgen)
-* Ich möchte eine Behörde entfernen
-* Ich möchte das Logo einer Behörde ändern
+* Ich möchte eine [Behörde entfernen](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#beh%C3%B6rde-entfernen)
+* Ich möchte das [Logo einer Behörde ändern](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#beh%C3%B6rdenlogo-%C3%A4ndern)
 
 **Stichworte**
-* Ich möchte die Stichworte einer Behörde anpassen
+* Ich möchte die [Stichworte einer Behörde anpassen](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#stichworte-%C3%A4ndern)
 
 
 ***
