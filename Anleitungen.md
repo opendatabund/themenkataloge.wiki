@@ -1,4 +1,4 @@
-### Übersicht
+## Übersicht
 
 _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutzen, um..._
 
@@ -9,4 +9,10 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 
 **Stichworte**
 * Ich möchte die Stichworte einer Behörde anpassen
- 
+
+
+***
+
+### Neue Behörde hinzufügen
+### Behörde entfernen
+### Behördenlogo ändern
