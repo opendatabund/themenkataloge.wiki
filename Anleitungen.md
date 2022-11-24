@@ -12,8 +12,12 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 ***
 
 ### Neue Behörde hinzufügen
+placeholder
 ### Behörde entfernen
+placeholder
 ### Behördenlogo ändern
+placeholder
 
 ***
 ### Stichworte ändern
+placeholder
