@@ -8,6 +8,10 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 **Stichworte**
 * Ich möchte die [Stichworte einer Behörde anpassen](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#stichworte-%C3%A4ndern)
 
+**Website**
+* Ich möchte das Impressum anpassen
+* Ich möchte die Datenschutzerklärung anpassen
+* Ich möchte die "Warum Themenkataloge?"-Seite anpassen
 
 ***
 
