@@ -9,9 +9,9 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 * Ich möchte die [Stichworte einer Behörde anpassen](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#stichworte-%C3%A4ndern)
 
 **Website**
-* Ich möchte das Impressum anpassen
-* Ich möchte die Datenschutzerklärung anpassen
-* Ich möchte die "Warum Themenkataloge?"-Seite anpassen
+* Ich möchte das Impressum ändern
+* Ich möchte die Datenschutzerklärung ändern
+* Ich möchte die "Warum Themenkataloge?"-Seite ändern
 
 ***
 
@@ -27,7 +27,7 @@ placeholder
 4. Ersetze den Dateinamen unter `cover_image` mit dem neuen Dateinamen.
 5. Füge eine Beschreibung zu den Veränderungen unter `commit changes` und drücke auf die grüne `commit changes`-Taste.
 
-> 🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten.
+> _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
 
 ***
 ### Stichworte ändern
@@ -36,4 +36,28 @@ placeholder
 3. Führe deine Änderungen im Editor durch.
 4. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf die grüne "commit changes"-Taste.
 
-> 🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten.
+> _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
+
+***
+### Impressum ändern
+1. Öffne die Impressumsseite im Editor-Modus direkt [hier](https://github.com/opendatabund/themenkataloge/edit/main/content/documentation/impressum.md).
+2. Führe deine Änderungen im Editor durch.
+3. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf die grüne "commit changes"-Taste.
+
+> _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
+
+***
+### Datenschutzerklärung ändern
+1. Öffne die Datenschutzerklärungsseite im Editor-Modus direkt [hier](https://github.com/opendatabund/themenkataloge/edit/main/content/documentation/datenschutzerklaerung.md).
+2. Führe deine Änderungen im Editor durch.
+3. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf die grüne "commit changes"-Taste.
+
+> _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
+
+***
+### "Warum Themenkataloge?"-Seite ändern
+1. Öffne die "Warum Themenkataloge?"-Seite im Editor-Modus direkt [hier](https://github.com/opendatabund/themenkataloge/edit/main/content/documentation/anleitung.md).
+2. Führe deine Änderungen im Editor durch.
+3. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf die grüne "commit changes"-Taste.
+
+> _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
