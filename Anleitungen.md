@@ -27,7 +27,7 @@ placeholder
 4. Ersetze den Dateinamen unter `cover_image` mit dem neuen Dateinamen.
 5. Füge eine Beschreibung zu den Veränderungen unter `commit changes` und drücke auf die grüne `commit changes`-Taste.
 
-`🤖 Die Website wird jetzt automatisch mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten 🤖 `
+`🤖 Die Website wird jetzt automatisiert im Hintergrund mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten 🤖 ` ([status](https://github.com/opendatabund/themenkataloge/actions))
 
 ***
 ### Stichworte ändern
