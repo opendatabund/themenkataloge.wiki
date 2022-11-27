@@ -24,4 +24,9 @@ placeholder
 
 ***
 ### Stichworte ändern
-placeholder
+1. Klicke auf die jeweilige Behörde [hier](https://github.com/opendatabund/themenkataloge/tree/main/content/catalogue).
+2. Klicke auf das Stift-Symbol um den Editor zu aktivieren.
+3. Führe deine Änderungen im Editor durch.
+4. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf das grüne "commit changes" button.
+
+Die Website wird jetzt automatisch mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten.
