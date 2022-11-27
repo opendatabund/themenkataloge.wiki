@@ -9,9 +9,9 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 * Ich möchte die [Stichworte einer Behörde anpassen](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#stichworte-%C3%A4ndern)
 
 **Website**
-* Ich möchte das Impressum ändern
-* Ich möchte die Datenschutzerklärung ändern
-* Ich möchte die "Warum Themenkataloge?"-Seite ändern
+* Ich möchte das [Impressum ändern](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#impressum-%C3%A4ndern)
+* Ich möchte die [Datenschutzerklärung ändern](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#datenschutzerkl%C3%A4rung-%C3%A4ndern)
+* Ich möchte die ["Warum Themenkataloge?"-Seite ändern](https://github.com/opendatabund/themenkataloge/wiki/Anleitungen#warum-themenkataloge-seite-%C3%A4ndern)
 
 ***
 
@@ -46,7 +46,6 @@ placeholder
 
 > _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
 
-***
 ### Datenschutzerklärung ändern
 1. Öffne die Datenschutzerklärungsseite im Editor-Modus direkt [hier](https://github.com/opendatabund/themenkataloge/edit/main/content/documentation/datenschutzerklaerung.md).
 2. Führe deine Änderungen im Editor durch.
@@ -54,7 +53,6 @@ placeholder
 
 > _🤖 Die Website wird jetzt [automatisiert im Hintergrund](https://github.com/opendatabund/themenkataloge/actions) mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten._
 
-***
 ### "Warum Themenkataloge?"-Seite ändern
 1. Öffne die "Warum Themenkataloge?"-Seite im Editor-Modus direkt [hier](https://github.com/opendatabund/themenkataloge/edit/main/content/documentation/anleitung.md).
 2. Führe deine Änderungen im Editor durch.
