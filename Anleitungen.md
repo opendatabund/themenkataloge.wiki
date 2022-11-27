@@ -19,14 +19,21 @@ _Mitarbeitende des Kompetenzzentrums Open Data können folgende Anleitungen nutz
 placeholder
 ### Behörde entfernen
 placeholder
+
 ### Behördenlogo ändern
-placeholder
+1. Speichere das neue Logo [hier](https://github.com/opendatabund/themenkataloge/tree/main/static/uploads/images) ab.
+2. Klicke auf die Behörde [hier](https://github.com/opendatabund/themenkataloge/tree/main/content/catalogue), für die das neue Logo ist.
+3. Klicke auf das Stift-Symbol um den Editor zu aktivieren.
+4. Ersetze den Dateinamen unter "cover_image" mit dem neuen Dateinamen.
+5. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf die grüne "commit changes"-Taste.
+
+:robot: Die Website wird jetzt automatisch mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten.
 
 ***
 ### Stichworte ändern
 1. Klicke auf die jeweilige Behörde [hier](https://github.com/opendatabund/themenkataloge/tree/main/content/catalogue).
 2. Klicke auf das Stift-Symbol um den Editor zu aktivieren.
 3. Führe deine Änderungen im Editor durch.
-4. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf das grüne "commit changes" button.
+4. Füge eine Beschreibung zu den Veränderungen unter "commit changes" und drücke auf die grüne "commit changes"-Taste.
 
-Die Website wird jetzt automatisch mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten.
+🤖 Die Website wird jetzt automatisch mit den Änderungen erstellt - das dauert i.d.R. 1-3 Minuten.
